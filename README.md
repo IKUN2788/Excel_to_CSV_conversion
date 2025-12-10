@@ -1,3 +1,5 @@
+<img width="902" height="762" alt="image" src="https://github.com/user-attachments/assets/6f2521a6-0ee3-40df-8f40-9f338cedb893" />
+
 ### Python实战：构建一个功能强大的Excel/CSV批量转换工具 (PyQt5 GUI版)
 
 在数据处理的工作流中，我们经常需要将Excel文件 (`.xlsx`) 或不同编码的CSV文件统一转换为标准的UTF-8 CSV格式，以便于后续的数据分析或导入数据库。
