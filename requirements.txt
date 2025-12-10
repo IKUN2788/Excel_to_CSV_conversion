@@ -1,0 +1,4 @@
+PyQt5
+chardet
+python-calamine
+pyinstaller
